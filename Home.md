@@ -1,4 +1,3 @@
-# SAGE Replay Reader
 Ein vBulletin 4 Replay-Parser in PHP für C&C Spiele auf Basis der XML SAGE und SAGE 2.0 Engine.  
 Unterstützt Tiberium Wars, Kanes Rache, Alarmstufe Rot 3 + Beta, Der Aufstand und Tiberian Twilight + Beta >Rev 8
 
